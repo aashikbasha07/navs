@@ -1,1 +1,2 @@
 # navs
+output  https://aashikbasha07.github.io/navs/
